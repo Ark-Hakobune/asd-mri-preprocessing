@@ -1,0 +1,15 @@
+{
+  "schema_version": "surface-fc-auto-qc/2.0",
+  "scope": "automated_exploratory_no_manual_visual_qc",
+  "maximum_mean_fd_mm": 0.2,
+  "minimum_retained_volumes": 100,
+  "minimum_retained_fraction_after_nss": 0.8,
+  "minimum_valid_node_fraction": 0.95,
+  "minimum_nominal_regression_dof": 50,
+  "maximum_nuisance_projection_fraction": 0.000001,
+  "minimum_registration_overlap": 0.8,
+  "uncertain_if_censor_gap_seconds_above": 10,
+  "uncertain_if_mean_fc_above": 0.6,
+  "uncertain_if_top_mode_energy_above": 0.95,
+  "note": "FC/gap thresholds are conservative engineering review triggers, not validated clinical thresholds. No diagnosis or model accuracy used. Missing registration/FD metrics => UNCERTAIN. No negative-edge requirement. Surface vertex coverage is not acquisition support coverage."
+}

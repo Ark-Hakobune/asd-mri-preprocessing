@@ -1,0 +1,5 @@
+# Python 3.12.7. Versions used for the CPU test run.
+numpy==1.26.4
+scipy==1.13.1
+nibabel==5.3.2
+pytest==7.4.4
